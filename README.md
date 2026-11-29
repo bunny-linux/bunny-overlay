@@ -1,6 +1,6 @@
 # bunny-overlay
 
-The Gentoo overlay for [Bunny Linux](https://github.com/bunnyos-dev/bunnyos):
+The Gentoo overlay for [Bunny Linux](https://github.com/bunny-linux/bunny-linux):
 `bunny` today, and the Bunny Linux desktop packages later.
 
 | Package | What it is |
@@ -15,7 +15,7 @@ With `eselect repository` (it needs git for syncing):
 
 ```sh
 sudo emerge --ask app-eselect/eselect-repository dev-vcs/git
-sudo eselect repository add bunny git https://github.com/bunnyos-dev/bunny-overlay.git
+sudo eselect repository add bunny git https://github.com/bunny-linux/bunny-overlay.git
 sudo emaint sync -r bunny
 ```
 
@@ -26,7 +26,7 @@ sudo emerge --ask app-admin/bunny-bin
 bunny --version
 ```
 
-Then follow the guide: https://bunnyos-dev.github.io/bunnyos/
+Then follow the guide: https://bunny-linux.github.io/bunny-linux/
 
 ## Replacing Gentoo's packages
 

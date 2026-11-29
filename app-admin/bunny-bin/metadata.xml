@@ -12,8 +12,8 @@
 		installs the prebuilt release; app-admin/bunny builds it from git.
 	</longdescription>
 	<upstream>
-		<remote-id type="github">bunnyos-dev/bunnyos</remote-id>
-		<bugs-to>https://github.com/bunnyos-dev/bunnyos/issues</bugs-to>
-		<doc>https://bunnyos-dev.github.io/bunnyos/</doc>
+		<remote-id type="github">bunny-linux/bunny-linux</remote-id>
+		<bugs-to>https://github.com/bunny-linux/bunny-linux/issues</bugs-to>
+		<doc>https://bunny-linux.github.io/bunny-linux/</doc>
 	</upstream>
 </pkgmetadata>

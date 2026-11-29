@@ -4,8 +4,8 @@
 EAPI=8
 
 DESCRIPTION="One file describes your Gentoo system; bunny makes it so (prebuilt)"
-HOMEPAGE="https://github.com/bunnyos-dev/bunnyos"
-SRC_URI="https://github.com/bunnyos-dev/bunnyos/releases/download/v${PV}/bunny-x86_64-linux -> ${P}-x86_64-linux"
+HOMEPAGE="https://github.com/bunny-linux/bunny-linux"
+SRC_URI="https://github.com/bunny-linux/bunny-linux/releases/download/v${PV}/bunny-x86_64-linux -> ${P}-x86_64-linux"
 S="${WORKDIR}"
 
 LICENSE="GPL-3"
@@ -35,5 +35,5 @@ src_install() {
 
 pkg_postinst() {
 	elog "Start with:  bunny import > bunny.toml"
-	elog "The guide:   https://bunnyos-dev.github.io/bunnyos/"
+	elog "The guide:   https://bunny-linux.github.io/bunny-linux/"
 }
