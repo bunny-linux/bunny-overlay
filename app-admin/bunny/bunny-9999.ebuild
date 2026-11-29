@@ -6,8 +6,8 @@ EAPI=8
 inherit cargo git-r3
 
 DESCRIPTION="One file describes your Gentoo system; bunny makes it so"
-HOMEPAGE="https://github.com/bunnyos-dev/bunnyos"
-EGIT_REPO_URI="https://github.com/bunnyos-dev/bunnyos.git"
+HOMEPAGE="https://github.com/bunny-linux/bunny-linux"
+EGIT_REPO_URI="https://github.com/bunny-linux/bunny-linux.git"
 
 LICENSE="GPL-3"
 # Licences of the Rust crates bunny is built from.
@@ -34,5 +34,5 @@ src_install() {
 
 pkg_postinst() {
 	elog "Start with:  bunny import > bunny.toml"
-	elog "The guide:   https://bunnyos-dev.github.io/bunnyos/"
+	elog "The guide:   https://bunny-linux.github.io/bunny-linux/"
 }

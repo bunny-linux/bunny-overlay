@@ -12,7 +12,7 @@
 		the real one is designed.
 	</longdescription>
 	<upstream>
-		<remote-id type="github">bunnyos-dev/bunnyos</remote-id>
-		<bugs-to>https://github.com/bunnyos-dev/bunnyos/issues</bugs-to>
+		<remote-id type="github">bunny-linux/bunny-linux</remote-id>
+		<bugs-to>https://github.com/bunny-linux/bunny-linux/issues</bugs-to>
 	</upstream>
 </pkgmetadata>

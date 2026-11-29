@@ -7,7 +7,7 @@ Gentoo, and each needs a reason written down here.
 
 This list is how Bunny Linux keeps track of how far it has drifted from Gentoo
 (see "Relationship to Gentoo" in the
-[design doc](https://github.com/bunnyos-dev/bunnyos/blob/main/docs/DESIGN.md)).
+[design doc](https://github.com/bunny-linux/bunny-linux/blob/main/docs/DESIGN.md)).
 If it keeps growing, that is the moment to stop and rethink.
 
 The `overrides` check in CI fails when a package here shadows one in

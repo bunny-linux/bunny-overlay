@@ -4,7 +4,7 @@
 EAPI=8
 
 DESCRIPTION="Bunny Linux's name for the system (os-release) and its fastfetch logo"
-HOMEPAGE="https://github.com/bunnyos-dev/bunnyos"
+HOMEPAGE="https://github.com/bunny-linux/bunny-linux"
 S="${WORKDIR}"
 
 LICENSE="GPL-2"
@@ -32,9 +32,9 @@ src_install() {
 	PRETTY_NAME="Bunny Linux"
 	VERSION="${PV}"
 	VERSION_ID=${PV}
-	HOME_URL="https://github.com/bunnyos-dev/bunnyos"
-	DOCUMENTATION_URL="https://bunnyos-dev.github.io/bunnyos/"
-	BUG_REPORT_URL="https://github.com/bunnyos-dev/bunnyos/issues"
+	HOME_URL="https://github.com/bunny-linux/bunny-linux"
+	DOCUMENTATION_URL="https://bunny-linux.github.io/bunny-linux/"
+	BUG_REPORT_URL="https://github.com/bunny-linux/bunny-linux/issues"
 	EOF
 
 	# PLACEHOLDER logo, until the real one is designed.
