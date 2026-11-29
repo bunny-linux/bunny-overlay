@@ -32,7 +32,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        package: [app-admin/bunny-bin, app-admin/bunny, sys-apps/bunny-release]
+        package: [app-admin/bunny-bin, app-admin/bunny, sys-apps/bunny-release, gui-apps/hyprshot]
     container:
       image: gentoo/stage3:latest
     steps:
@@ -48,6 +48,8 @@ jobs:
           printf '[bunny]\nlocation = /var/db/repos/bunny\n' > /etc/portage/repos.conf/bunny.conf
           # Live ebuilds aren't keyworded; accept this one for the test.
           printf 'app-admin/bunny **\n' > /etc/portage/package.accept_keywords/bunny
+          # Testing-only packages here.
+          printf 'gui-apps/hyprshot ~amd64\n' >> /etc/portage/package.accept_keywords/bunny
       - name: Use Gentoo's prebuilt packages where there are some
         run: |
           printf 'FEATURES="getbinpkg -ipc-sandbox -network-sandbox -pid-sandbox"\n' >> /etc/portage/make.conf
