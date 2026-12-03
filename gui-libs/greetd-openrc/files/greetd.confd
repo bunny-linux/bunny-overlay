@@ -1,0 +1,9 @@
+# Options for greetd (see `greetd --help`). The login screen itself is set
+# up in /etc/greetd/config.toml.
+#GREETD_ARGS="--config /etc/greetd/config.toml"
+
+# greetd takes over the virtual terminal named in config.toml ([terminal]
+# vt, 1 by default). If agetty also runs there (agetty.tty1), the two fight
+# over it: either turn that one off
+#   rc-update del agetty.tty1 default
+# or give greetd another terminal in config.toml.
