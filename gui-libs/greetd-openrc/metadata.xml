@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="project">
+		<name>Bunny Linux</name>
+	</maintainer>
+	<longdescription>
+		An OpenRC start script for greetd, the login manager. Gentoo's
+		gui-libs/greetd only installs a systemd unit, so on OpenRC it had to
+		be written by hand. Installs /etc/init.d/greetd (run under
+		supervise-daemon, so it's restarted if it stops) and
+		/etc/conf.d/greetd. Its own name, so it doesn't replace Gentoo's
+		package; if Gentoo ships a script one day, this one goes.
+	</longdescription>
+	<upstream>
+		<bugs-to>https://github.com/bunny-linux/bunny-overlay/issues</bugs-to>
+	</upstream>
+</pkgmetadata>

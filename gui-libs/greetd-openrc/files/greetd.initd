@@ -1,0 +1,26 @@
+#!/sbin/openrc-run
+# Copyright 2026 Bunny Linux contributors
+# Distributed under the terms of the GNU General Public License v2
+
+name="greetd"
+description="greetd, the login manager"
+supervisor="supervise-daemon"
+command="/usr/bin/greetd"
+command_args="${GREETD_ARGS}"
+# greetd logs to stderr; keep it where OpenRC logs services.
+error_log="/var/log/greetd.log"
+
+depend() {
+	need localmount
+	use elogind dbus logger
+	after bootmisc consolefont keymaps modules netmount
+	provide display-manager
+}
+
+start_pre() {
+	checkpath -f -m 0644 -o root:root "${error_log}"
+	if [ ! -f /etc/greetd/config.toml ]; then
+		eerror "/etc/greetd/config.toml is missing; greetd won't start without it."
+		return 1
+	fi
+}

@@ -8,6 +8,7 @@ The Gentoo overlay for [Bunny Linux](https://github.com/bunny-linux/bunny-linux)
 | `app-admin/bunny-bin` | The latest bunny release, prebuilt. Installs in seconds. |
 | `app-admin/bunny` | bunny built from the latest code on GitHub (`-9999`). For testing what's coming. |
 | `sys-apps/bunny-release` | Says the system is Bunny Linux (`/etc/os-release`), with the logo for fastfetch (a placeholder for now). |
+| `gui-libs/greetd-openrc` | An OpenRC service for greetd, the login manager (Gentoo's package only has a systemd unit). |
 
 ## Add the overlay
 

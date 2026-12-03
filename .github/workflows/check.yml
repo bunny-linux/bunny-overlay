@@ -32,7 +32,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        package: [app-admin/bunny-bin, app-admin/bunny, sys-apps/bunny-release]
+        package: [app-admin/bunny-bin, app-admin/bunny, sys-apps/bunny-release, gui-libs/greetd-openrc]
     container:
       image: gentoo/stage3:latest
     steps:
@@ -59,6 +59,15 @@ jobs:
         run: |
           bunny --version
           bunny check --help >/dev/null
+      - name: Check greetd's service
+        if: matrix.package == 'gui-libs/greetd-openrc'
+        run: |
+          set -x
+          [ -x /etc/init.d/greetd ]
+          [ -f /etc/conf.d/greetd ]
+          head -n1 /etc/init.d/greetd | grep -q '^#!/sbin/openrc-run'
+          # Plain sh syntax, as openrc-run reads it.
+          sh -n /etc/init.d/greetd
       - name: Check the system says Bunny Linux
         if: matrix.package == 'sys-apps/bunny-release'
         run: |
