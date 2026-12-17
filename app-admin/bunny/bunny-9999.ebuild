@@ -30,6 +30,11 @@ src_unpack() {
 src_install() {
 	dobin "$(cargo_target_dir)/bunny"
 	einstalldocs
+	# Which commit this is. This version has no number, so `bunny update`
+	# reads it to tell when the code has moved on, and rebuilds bunny.
+	echo "${EGIT_VERSION}" > "${T}/commit" || die
+	insinto /usr/share/bunny
+	doins "${T}/commit"
 }
 
 pkg_postinst() {
