@@ -37,7 +37,9 @@ src_install() {
 	BUG_REPORT_URL="https://github.com/bunny-linux/bunny-linux/issues"
 	EOF
 
-	# PLACEHOLDER logo, until the real one is designed.
+	# Bunny Linux's logo as text dots (braille), made from the artist's
+	# solid icon (bunny-linux repo, branding/logo). The logo itself isn't
+	# GPL: branding/logo/LICENSE.md there says how it may be used.
 	insinto /usr/share/bunny-release
 	doins "${FILESDIR}"/logo.txt
 
