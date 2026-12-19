@@ -3,17 +3,24 @@
 // ~/.config/fastfetch/config.jsonc takes over from this one.
 {
     "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
-    // Bunny Linux's logo, the hopping bunny, as text dots (braille).
-    // fastfetch would otherwise show Gentoo's, from ID_LIKE=gentoo.
+    // Bunny Linux's logo, the hopping bunny, as text dots (braille), in
+    // cream. fastfetch would otherwise show Gentoo's, from ID_LIKE=gentoo.
     "logo": {
         "type": "file",
         "source": "/usr/share/bunny-release/logo.txt",
         "color": {
-            "1": "white"
+            "1": "38;2;236;229;212"
         }
     },
-    // fastfetch's own default list. A config file has to name the modules,
-    // or fastfetch shows none.
+    // Cut lines off at the window's edge rather than wrapping them: a
+    // wrapped line pushes everything down and splits the logo in two.
+    // Some terminals wrap anyway, so the list below also keeps every line
+    // short.
+    "display": {
+        "disableLinewrap": true
+    },
+    // A short list, about as tall as the logo. A config file has to name
+    // the modules, or fastfetch shows none.
     "modules": [
         "title",
         "separator",
@@ -21,27 +28,16 @@
         "host",
         "kernel",
         "uptime",
-        "packages",
+        // flatpak-system and flatpak-user counted as one "flatpak".
+        { "type": "packages", "combined": true },
         "shell",
-        "display",
-        "de",
         "wm",
-        "wmtheme",
-        "theme",
-        "icons",
-        "font",
-        "cursor",
         "terminal",
-        "terminalfont",
         "cpu",
         "gpu",
         "memory",
-        "swap",
-        "disk",
-        "localip",
-        "battery",
-        "poweradapter",
-        "locale",
+        // Only the system disk: every extra drive is another long line.
+        { "type": "disk", "folders": "/" },
         "break",
         "colors"
     ]
