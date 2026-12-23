@@ -68,6 +68,7 @@ jobs:
           [ "$ID" = bunny ] && [ "$ID_LIKE" = gentoo ] && [ "$NAME" = "Bunny Linux" ]
           grep -Eq "^NAME=['\"]?Gentoo" /usr/lib/os-release
           [ -s /usr/share/bunny-release/logo.txt ]
+          grep -q 'Nataliia Fedorova' /usr/share/bunny-release/logo-LICENSE.md
           [ -f /etc/xdg/fastfetch/config.jsonc ]
           # Removing it gives Gentoo's link back.
           emerge --quiet --unmerge sys-apps/bunny-release

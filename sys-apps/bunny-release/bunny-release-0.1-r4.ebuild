@@ -37,11 +37,12 @@ src_install() {
 	BUG_REPORT_URL="https://github.com/bunny-linux/bunny-linux/issues"
 	EOF
 
-	# Bunny Linux's logo as text dots (braille), made from the artist's
-	# solid icon (bunny-linux repo, branding/logo). The logo itself isn't
-	# GPL: branding/logo/LICENSE.md there says how it may be used.
+	# Bunny Linux's logo as text dots (braille), made from the logo drawn
+	# by Nataliia Fedorova (bunny-linux repo, branding/logo). The logo isn't
+	# GPL: logo-LICENSE.md credits her and says how it may be used, so it's
+	# installed beside it.
 	insinto /usr/share/bunny-release
-	doins "${FILESDIR}"/logo.txt
+	doins "${FILESDIR}"/logo.txt "${FILESDIR}"/logo-LICENSE.md
 
 	# fastfetch reads /etc/xdg/fastfetch/config.jsonc when the user has
 	# none of their own.

@@ -37,3 +37,7 @@ Each of those needs a reason in [OVERRIDES.md](OVERRIDES.md); CI checks it.
 
 The ebuilds and other files here are GPL-2, like Gentoo's own tree. bunny
 itself is GPL-3.
+
+The bunny logo is the exception. It was drawn by **Nataliia Fedorova** and has
+its own licence, not the GPL:
+[logo-LICENSE.md](sys-apps/bunny-release/files/logo-LICENSE.md).

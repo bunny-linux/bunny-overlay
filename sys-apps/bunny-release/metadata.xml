@@ -8,8 +8,8 @@
 		Says the system is Bunny Linux: an /etc/os-release with
 		NAME="Bunny Linux", ID=bunny and ID_LIKE=gentoo (Gentoo's own stays
 		in /usr/lib/os-release), plus Bunny Linux's logo and a system-wide
-		fastfetch setting that shows it. The logo is a placeholder until
-		the real one is designed.
+		fastfetch setting that shows it. The logo was drawn by Nataliia
+		Fedorova and has its own licence (logo-LICENSE.md), not the GPL.
 	</longdescription>
 	<upstream>
 		<remote-id type="github">bunny-linux/bunny-linux</remote-id>
