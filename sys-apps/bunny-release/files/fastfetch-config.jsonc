@@ -18,7 +18,13 @@
     // Some terminals wrap anyway, so the list below also keeps every line
     // short.
     "display": {
-        "disableLinewrap": true
+        "disableLinewrap": true,
+        // The labels and the title in copper, a soft warm colour that suits
+        // the cream bunny. Without this fastfetch picks its own.
+        "color": {
+            "keys": "38;2;226;160;122",
+            "title": "38;2;226;160;122"
+        }
     },
     // A short list, about as tall as the logo. A config file has to name
     // the modules, or fastfetch shows none.
