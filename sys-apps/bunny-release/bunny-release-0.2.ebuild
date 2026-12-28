@@ -32,8 +32,8 @@ src_install() {
 	PRETTY_NAME="Bunny Linux"
 	VERSION="${PV}"
 	VERSION_ID=${PV}
-	HOME_URL="https://github.com/bunny-linux/bunny-linux"
-	DOCUMENTATION_URL="https://bunny-linux.github.io/bunny-linux/"
+	HOME_URL="https://bunnylinux.org"
+	DOCUMENTATION_URL="https://bunnylinux.org/guide/"
 	BUG_REPORT_URL="https://github.com/bunny-linux/bunny-linux/issues"
 	EOF
 
